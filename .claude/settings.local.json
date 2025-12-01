@@ -7,7 +7,8 @@
       "Bash(head:*)",
       "Bash(npm install)",
       "Bash(ls:*)",
-      "mcp__ide__getDiagnostics"
+      "mcp__ide__getDiagnostics",
+      "Bash(GITHUB_ACTIONS=true npm run build:*)"
     ],
     "deny": [],
     "ask": []
