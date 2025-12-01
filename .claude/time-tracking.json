@@ -1,0 +1,70 @@
+{
+  "sessions": {
+    "51d1858d-a55c-4615-b3c9-3f03867f49d3": {
+      "start_time": "2025-11-24T06:11:05Z",
+      "status": "completed",
+      "session_id": "51d1858d-a55c-4615-b3c9-3f03867f49d3",
+      "end_time": "2025-11-24T06:14:35Z",
+      "duration_seconds": 210,
+      "duration_formatted": "0h 3m"
+    },
+    "3842c00e-330c-44fc-aa69-64023bc9c6d4": {
+      "start_time": "2025-11-24T06:14:41Z",
+      "status": "completed",
+      "session_id": "3842c00e-330c-44fc-aa69-64023bc9c6d4",
+      "end_time": "2025-11-24T06:34:05Z",
+      "duration_seconds": 1164,
+      "duration_formatted": "0h 19m"
+    },
+    "1a2116aa-fd16-40b2-9218-cf05bbe88756": {
+      "start_time": "2025-11-24T06:34:42Z",
+      "status": "completed",
+      "session_id": "1a2116aa-fd16-40b2-9218-cf05bbe88756",
+      "end_time": "2025-11-24T06:37:38Z",
+      "duration_seconds": 176,
+      "duration_formatted": "0h 2m"
+    },
+    "5f120cb7-b3e0-47c1-9522-9a7b84fc0cb8": {
+      "start_time": "2025-11-24T07:46:54Z",
+      "status": "completed",
+      "session_id": "5f120cb7-b3e0-47c1-9522-9a7b84fc0cb8",
+      "end_time": "2025-11-24T09:46:40Z",
+      "duration_seconds": 7186,
+      "duration_formatted": "1h 59m"
+    },
+    "8ce2e240-29ac-454b-b793-e29678b9c14f": {
+      "start_time": "2025-11-24T08:41:19Z",
+      "status": "completed",
+      "session_id": "8ce2e240-29ac-454b-b793-e29678b9c14f",
+      "end_time": "2025-11-24T09:29:14Z",
+      "duration_seconds": 2875,
+      "duration_formatted": "0h 47m"
+    },
+    "83a466dc-d9f8-47aa-aeca-419e6282cd9d": {
+      "start_time": "2025-11-24T09:31:09Z",
+      "status": "in_progress",
+      "session_id": "83a466dc-d9f8-47aa-aeca-419e6282cd9d"
+    },
+    "c45a1c9e-1adf-4a61-9101-74ba7eb78283": {
+      "start_time": "2025-12-01T15:30:52Z",
+      "status": "completed",
+      "session_id": "c45a1c9e-1adf-4a61-9101-74ba7eb78283",
+      "end_time": "2025-12-01T15:35:40Z",
+      "duration_seconds": 288,
+      "duration_formatted": "0h 4m"
+    },
+    "c38370be-04fa-4a3b-9901-8ce7cf045660": {
+      "start_time": "2025-12-01T16:20:28Z",
+      "status": "completed",
+      "session_id": "c38370be-04fa-4a3b-9901-8ce7cf045660",
+      "end_time": "2025-12-01T16:50:35Z",
+      "duration_seconds": 1807,
+      "duration_formatted": "0h 30m"
+    },
+    "edde9c97-5357-4807-af73-8514b1b14687": {
+      "start_time": "2025-12-01T16:50:42Z",
+      "status": "in_progress",
+      "session_id": "edde9c97-5357-4807-af73-8514b1b14687"
+    }
+  }
+}
